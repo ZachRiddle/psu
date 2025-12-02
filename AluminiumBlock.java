@@ -1,5 +1,6 @@
 public class AluminiumBlock {
-
+    //Problem Statement: Describe what we did in class
+    
     public double temp; //this is a field
     public static double pricePerGram = 1.01;
 
